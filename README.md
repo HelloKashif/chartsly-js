@@ -1,6 +1,6 @@
 # chartsly
 
-Charts and on-brand images from your data, in one call. The official [Chartsly](https://chartsly.com) client for Node 18+, Bun, Deno and the browser. Typed from the API's own OpenAPI file; free, with 10,000 renders a month.
+Charts and on-brand images from your data, in one call. The official [Chartsly](https://chartsly.com) client for Node 20+, Bun, Deno and the browser. Typed from the API's own OpenAPI file; free, with 10,000 renders a month.
 
 ```sh
 npm install chartsly
