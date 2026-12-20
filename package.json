@@ -1,0 +1,30 @@
+{
+  "name": "chartsly",
+  "version": "0.1.0",
+  "description": "Make charts and on-brand images from your data. The official Chartsly API client for Node, Bun, Deno and the browser.",
+  "keywords": ["chartsly", "chart", "image generation", "og image", "social card", "api"],
+  "homepage": "https://chartsly.com/docs/sdks",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/HelloKashif/chartsly-js.git" },
+  "bugs": "https://github.com/HelloKashif/chartsly-js/issues",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./server": { "types": "./dist/server.d.ts", "import": "./dist/server.js" }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "generate": "openapi-typescript https://chartsly.com/openapi.json -o src/schema.d.ts",
+    "build": "tsc -p tsconfig.json && cp src/schema.d.ts dist/schema.d.ts",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "openapi-typescript": "^7.13.0",
+    "typescript": "^5.6.0"
+  }
+}
